@@ -1,0 +1,5 @@
+101;Algoritmo y Estructura de Datos;1;4;5
+102;Análisis de Datos;0;2;2
+103;Matemática II;1;3;4
+104;Base de Datos Avanzado;2;5;4
+105;Desarrollo de Habilidades Profesionales III;3;3;3
